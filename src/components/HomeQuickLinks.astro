@@ -1,0 +1,44 @@
+---
+import { page, site } from '../data/site';
+
+const links = [
+  {
+    label: 'Experience',
+    href: page('experience'),
+    desc: 'GenAI at USAA, engineering at Qualcomm, and research roots',
+  },
+  {
+    label: 'Projects',
+    href: page('projects'),
+    desc: 'StereoVision, churn prediction, and applied ML builds',
+  },
+  {
+    label: 'Skills',
+    href: page('skills'),
+    desc: `${site.topSkills.slice(0, 4).join(', ')}, and more`,
+  },
+  {
+    label: 'About',
+    href: page('about'),
+    desc: 'Problem-first mindset, team fit, and beyond work',
+  },
+];
+---
+
+<section class="page-section pt-0">
+  <div class="mx-auto max-w-3xl">
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+      {
+        links.map((item) => (
+          <a href={item.href} class="explore-card group">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-sm font-semibold text-foreground sm:text-base">{item.label}</h3>
+              <span class="explore-card-arrow" aria-hidden="true">→</span>
+            </div>
+            <p class="mt-2 text-xs leading-relaxed text-muted sm:text-sm">{item.desc}</p>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

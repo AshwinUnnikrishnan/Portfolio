@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import { page, site } from '../data/site';
+import profilePic from '../assets/profile_pic.png';
+---
+
+<section class="page-section pt-4">
+  <div class="mx-auto max-w-3xl">
+    <div class="pro-card flex flex-col gap-6 p-5 sm:flex-row sm:items-start sm:p-6">
+      <Image
+        src={profilePic}
+        alt={site.name}
+        class="h-28 w-28 shrink-0 rounded-lg object-cover"
+        widths={[112, 224]}
+        sizes="112px"
+      />
+      <div class="min-w-0 flex-1">
+        <h1 class="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+          {site.name}
+        </h1>
+        <p class="mt-1 text-base font-medium text-foreground">{site.title}</p>
+        <p class="mt-3 text-sm leading-relaxed text-muted">{site.journey}</p>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <a href={site.resumeUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Resume
+          </a>
+          <a href={page('why-hire-me')} class="btn-secondary">Why hire me</a>
+          <a href={page('contact')} class="btn-secondary">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

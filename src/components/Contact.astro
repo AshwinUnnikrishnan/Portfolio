@@ -1,0 +1,62 @@
+---
+import { site } from '../data/site';
+---
+
+<section id="contact" class="page-section">
+  <div class="reveal mx-auto max-w-3xl">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-subtitle mb-6">Opportunities, collaborations, or questions</p>
+    <div class="pro-card grid gap-6 p-5 sm:grid-cols-2">
+      <div class="space-y-3 text-sm">
+        <div>
+          <p class="text-xs text-muted">Email</p>
+          <a href={`mailto:${site.email}`} class="text-foreground underline-offset-2 hover:underline">{site.email}</a>
+        </div>
+        <div>
+          <p class="text-xs text-muted">GitHub</p>
+          <a href={site.github} target="_blank" rel="noopener noreferrer" class="text-foreground underline-offset-2 hover:underline">
+            github.com/AshwinUnnikrishnan
+          </a>
+        </div>
+        <div>
+          <p class="text-xs text-muted">LinkedIn</p>
+          <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="text-foreground underline-offset-2 hover:underline">
+            linkedin.com/in/ashwin-unnikrishnan
+          </a>
+        </div>
+      </div>
+      <form action={site.formEndpoint} method="POST" class="space-y-3">
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_subject" value="Portfolio Contact" />
+        <input
+          type="text"
+          name="fullname"
+          placeholder="Full Name"
+          required
+          class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
+        />
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          required
+          class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
+        />
+        <input
+          type="text"
+          name="subject"
+          placeholder="Subject"
+          class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
+        />
+        <textarea
+          name="msg"
+          placeholder="Message"
+          rows="3"
+          required
+          class="w-full resize-none rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
+        ></textarea>
+        <button type="submit" class="btn-primary">Send</button>
+      </form>
+    </div>
+  </div>
+</section>

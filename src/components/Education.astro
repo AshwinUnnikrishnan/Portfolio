@@ -1,0 +1,24 @@
+---
+import { education } from '../data/education';
+---
+
+<section id="education" class="page-section">
+  <div class="mx-auto max-w-3xl">
+    <h2 class="section-title reveal">Education</h2>
+    <p class="section-subtitle reveal mb-6">Degrees and relevant coursework</p>
+    <div class="space-y-3">
+      {
+        education.map((edu, i) => (
+          <div class="reveal pro-card p-4" style={`transition-delay: ${i * 40}ms`}>
+            <h3 class="text-sm font-semibold leading-snug text-foreground sm:text-base">{edu.degree}</h3>
+            <p class="mt-1 text-sm text-muted">{edu.school}</p>
+            <p class="mt-3 text-xs leading-relaxed text-muted">
+              <span class="font-medium text-foreground/80">Coursework: </span>
+              {edu.coursework}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

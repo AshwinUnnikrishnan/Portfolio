@@ -1,0 +1,57 @@
+---
+import { Image } from 'astro:assets';
+import { projects } from '../data/projects';
+---
+
+<section id="projects" class="page-section">
+  <div class="mx-auto max-w-3xl">
+    <h2 class="section-title reveal">Projects</h2>
+    <p class="section-subtitle reveal mb-6">Selected work across ML, CV, and data engineering</p>
+    <div class="grid gap-3 sm:grid-cols-2">
+      {
+        projects.map((project, i) => (
+          project.link ? (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="reveal pro-card-hover group block overflow-hidden"
+              style={`transition-delay: ${i * 30}ms`}
+            >
+              <div class="h-28 overflow-hidden border-b border-line">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  class="h-full w-full object-cover"
+                  widths={[400, 600]}
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                />
+              </div>
+              <div class="p-3">
+                <h3 class="text-sm font-semibold text-foreground">{project.title}</h3>
+                <p class="mt-1 text-xs leading-relaxed text-muted">{project.description}</p>
+                <span class="mt-2 inline-block text-xs font-medium text-muted underline-offset-2 group-hover:underline">GitHub →</span>
+              </div>
+            </a>
+          ) : (
+            <div class="reveal pro-card overflow-hidden" style={`transition-delay: ${i * 30}ms`}>
+              <div class="h-28 overflow-hidden border-b border-line">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  class="h-full w-full object-cover"
+                  widths={[400, 600]}
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                />
+              </div>
+              <div class="p-3">
+                <h3 class="text-sm font-semibold text-foreground">{project.title}</h3>
+                <p class="mt-1 text-xs leading-relaxed text-muted">{project.description}</p>
+              </div>
+            </div>
+          )
+        ))
+      }
+    </div>
+  </div>
+</section>
