@@ -26,11 +26,13 @@ import { site } from '../data/site';
 
       <h2 class="resume-heading">Experience</h2>
       {experience.map((job) => (
-        <section class="resume-entry">
-          <h3 class="font-semibold">{job.role} · {job.company}</h3>
-          <p class="text-sm text-muted">{job.period}</p>
+        <section class="resume-entry resume-job">
+          <header>
+            <h3 class="font-semibold">{job.role} · {job.company}</h3>
+            <p class="text-sm text-muted">{job.period} · {job.location}</p>
+          </header>
           {job.highlights.length > 0 && (
-            <ul class="mt-1 list-disc pl-5 text-sm text-muted">
+            <ul class="mt-1 list-disc space-y-1 pl-5 text-sm text-muted">
               {job.highlights.map((item) => <li>{item}</li>)}
             </ul>
           )}

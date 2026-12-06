@@ -1,18 +1,45 @@
 export const skills = [
   {
-    category: 'GenAI and agents',
-    tools: ['RAG', 'MCP', 'LangGraph', 'LangChain', 'Tool calling', 'Structured outputs', 'Agent orchestration'],
+    category: 'Languages',
+    tools: ['Python', 'C++', 'Java', 'JavaScript', 'SQL', 'Shell / Bash', 'R'],
   },
   {
-    category: 'Evaluation and governance',
-    tools: ['LLM-as-a-judge', 'Agent evaluation', 'Guardrails', 'Human-in-the-loop review', 'LLM observability', 'Model governance', 'MLflow', 'Arize'],
+    category: 'Databases and vector search',
+    tools: ['PostgreSQL', 'FAISS', 'Snowflake', 'Neo4j', 'MongoDB', 'Pinecone'],
   },
   {
-    category: 'Cloud and data',
-    tools: ['AWS', 'Google Cloud', 'Vertex AI', 'Bedrock', 'Snowflake Intelligence', 'Airflow', 'Docker', 'PostgreSQL', 'Pinecone', 'FAISS'],
+    category: 'Libraries and frameworks',
+    tools: [
+      'PyTorch', 'TensorFlow', 'ONNX', 'OpenCV', 'Hugging Face', 'LangChain',
+      'LangGraph', 'Pandas', 'NumPy', 'Flask', 'Matplotlib', 'XGBoost',
+    ],
   },
   {
-    category: 'Machine learning and engineering',
-    tools: ['Python', 'SQL', 'C++', 'Java', 'JavaScript', 'PyTorch', 'TensorFlow', 'OpenCV', 'Hugging Face', 'XGBoost'],
+    category: 'Platforms and tools',
+    tools: [
+      'Git', 'AWS', 'Google Cloud (GCP)', 'Streamlit', 'Apache Airflow', 'Docker',
+      'MLflow', 'Vertex AI', 'GitHub Copilot', 'Claude Code', 'Codex', 'Cursor',
+      'Arize', 'AWS Bedrock', 'Snowflake CoWork', 'Snowflake Cortex',
+      'Snowflake Intelligence', 'AWS SageMaker', 'Domino Data Lab', 'Dialogflow CX',
+      'AWS Textract',
+    ],
+  },
+  {
+    category: 'GenAI techniques',
+    tools: [
+      'RAG', 'MCP', 'Tool and function calling', 'Structured outputs',
+      'Model versioning', 'LLM evaluation', 'AI guardrails', 'Human-in-the-loop review',
+      'LLM observability', 'Agent orchestration', 'Intelligent document parsing',
+      'Agent evaluation', 'Context engineering', 'Embeddings', 'CI/CD',
+    ],
+  },
+  {
+    category: 'Domains',
+    tools: [
+      'Generative AI', 'Agentic AI', 'LLMs', 'Machine learning', 'Deep learning',
+      'NLP', 'Prompt engineering', 'Semantic modeling', 'AI and model governance',
+      'Responsible AI', 'MLOps / LLMOps', 'Foundation models', 'Predictive modeling',
+      'Statistical analysis', 'Computer vision', 'A/B testing',
+    ],
   },
 ];

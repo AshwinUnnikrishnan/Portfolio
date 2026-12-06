@@ -130,7 +130,7 @@
   }
 
   .hero-portrait {
-    @apply row-start-1 aspect-square h-auto w-36 rounded-xl object-cover sm:col-start-2 sm:row-start-1 sm:w-full;
+    @apply row-start-1 h-auto w-36 rounded-xl sm:col-start-2 sm:row-start-1 sm:w-full;
   }
 
   .work-heading {
@@ -151,6 +151,35 @@
 
   .career-row {
     @apply grid gap-3 border-b border-line py-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-7;
+  }
+
+  .experience-highlights {
+    @apply mt-3 max-w-[68ch] list-disc space-y-3 pl-5 text-base leading-relaxed text-muted;
+    text-wrap: pretty;
+  }
+
+  .experience-highlights li::marker {
+    color: rgb(var(--c-accent));
+  }
+
+  .about-intro {
+    @apply mt-7 grid items-start gap-5 rounded-2xl border border-line bg-card p-4 sm:p-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.8fr)] md:gap-7 lg:p-8;
+  }
+
+  .about-portrait {
+    @apply h-auto w-full max-w-[17.5rem] rounded-xl md:max-w-none;
+  }
+
+  .about-copy p {
+    text-wrap: pretty;
+  }
+
+  .form-field {
+    @apply grid gap-1.5 text-sm font-medium;
+  }
+
+  .form-field input, .form-field textarea {
+    @apply min-w-0 rounded-md border border-line bg-surface px-3 py-2 font-normal text-foreground;
   }
 
   .resume-heading {
@@ -189,6 +218,15 @@
 
   .resume-entry {
     margin-top: 6pt;
+    break-inside: avoid;
+  }
+
+  .resume-job header {
+    break-after: avoid;
+    break-inside: avoid;
+  }
+
+  .resume-job li {
     break-inside: avoid;
   }
 

@@ -10,17 +10,17 @@ import { site } from '../data/site';
       <div class="space-y-3 text-sm">
         <div>
           <p class="text-xs text-muted">Email</p>
-          <a href={`mailto:${site.email}`} class="break-all text-foreground underline-offset-2 hover:underline">{site.email}</a>
+          <a href={`mailto:${site.email}`} class="[overflow-wrap:anywhere] text-foreground underline-offset-2 hover:underline">{site.email}</a>
         </div>
         <div>
           <p class="text-xs text-muted">GitHub</p>
-          <a href={site.github} target="_blank" rel="noopener noreferrer" class="text-foreground underline-offset-2 hover:underline">
+          <a href={site.github} target="_blank" rel="noopener noreferrer" class="[overflow-wrap:anywhere] text-foreground underline-offset-2 hover:underline">
             github.com/AshwinUnnikrishnan
           </a>
         </div>
         <div>
           <p class="text-xs text-muted">LinkedIn</p>
-          <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="text-foreground underline-offset-2 hover:underline">
+          <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="[overflow-wrap:anywhere] text-foreground underline-offset-2 hover:underline">
             linkedin.com/in/ashwin-unnikrishnan
           </a>
         </div>
@@ -28,37 +28,22 @@ import { site } from '../data/site';
       <form action={site.formEndpoint} method="POST" class="space-y-3">
         <input type="hidden" name="_captcha" value="false" />
         <input type="hidden" name="_subject" value="Portfolio Contact" />
-        <input
-          type="text"
-          name="fullname"
-          aria-label="Full name"
-          placeholder="Full Name"
-          required
-          class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
-        />
-        <input
-          type="email"
-          name="email"
-          aria-label="Email address"
-          placeholder="Email"
-          required
-          class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
-        />
-        <input
-          type="text"
-          name="subject"
-          aria-label="Subject"
-          placeholder="Subject"
-          class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
-        />
-        <textarea
-          name="msg"
-          aria-label="Message"
-          placeholder="Message"
-          rows="3"
-          required
-          class="w-full resize-none rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
-        ></textarea>
+        <label class="form-field">
+          <span>Full name</span>
+          <input type="text" name="fullname" autocomplete="name" required />
+        </label>
+        <label class="form-field">
+          <span>Email address</span>
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label class="form-field">
+          <span>Subject (optional)</span>
+          <input type="text" name="subject" />
+        </label>
+        <label class="form-field">
+          <span>Message</span>
+          <textarea name="msg" rows="4" required></textarea>
+        </label>
         <button type="submit" class="btn-primary">Send</button>
       </form>
     </div>
