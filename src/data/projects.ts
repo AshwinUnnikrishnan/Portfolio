@@ -7,10 +7,24 @@ import zillow from '../assets/zil.webp';
 import stock from '../assets/stock.jpeg';
 
 export const nutritionProject = {
-  title: 'AI-Assisted Health & Nutrition Platform',
+  title: 'Sanji Meals (HomeKitchen)',
   description: 'Built and deployed a nutrition tracker with OCR-assisted data capture, structured imports, and daily and monthly analytics. Users can process extracted data with an external LLM and import the results into the app.',
-  tools: 'Supabase · Render · OCR · Spec-driven development',
+  url: 'https://homekitchen-web.onrender.com/',
 };
+
+export const featuredApps = [
+  nutritionProject,
+  {
+    title: 'Grand Rally',
+    description: 'A pickleball tournament app for organizing events and following match results.',
+    url: 'https://grand-rally-web.onrender.com/',
+  },
+  {
+    title: 'Forge',
+    description: 'A gym app for building workouts around available equipment, logging sets, and reviewing training history.',
+    url: 'https://forge-p98l.onrender.com/index.html',
+  },
+];
 
 export interface Project {
   title: string;

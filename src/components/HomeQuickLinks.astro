@@ -1,6 +1,6 @@
 ---
 import { usaaWork } from '../data/experience';
-import { nutritionProject } from '../data/projects';
+import { featuredApps } from '../data/projects';
 import { page } from '../data/site';
 ---
 
@@ -20,8 +20,12 @@ import { page } from '../data/site';
     </ul>
     <div class="home-project">
       <div>
-        <h2 class="text-lg font-semibold">{nutritionProject.title}</h2>
-        <p class="mt-2 max-w-xl text-sm text-muted">{nutritionProject.description}</p>
+        <h2 class="text-lg font-semibold">Personal apps</h2>
+        <ul class="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+          {featuredApps.map(({ title, url }) => (
+            <li><a href={url} class="text-link">{title} <span aria-hidden="true">↗</span></a></li>
+          ))}
+        </ul>
       </div>
       <a href={page('projects')} class="text-link shrink-0">View projects <span aria-hidden="true">↗</span></a>
     </div>
