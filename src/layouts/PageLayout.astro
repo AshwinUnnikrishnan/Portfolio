@@ -2,7 +2,6 @@
 import Layout from './Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
-import ScrollReveal from '../islands/ScrollReveal';
 
 interface Props {
   title?: string;
@@ -14,9 +13,9 @@ const { title, description } = Astro.props;
 
 <Layout title={title} description={description}>
   <Navbar />
-  <main class="min-h-screen">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <main id="main-content" class="flex-1" tabindex="-1">
     <slot />
   </main>
   <Footer />
-  <ScrollReveal client:load />
 </Layout>

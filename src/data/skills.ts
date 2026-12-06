@@ -1,31 +1,18 @@
-export type SkillLevel = 'Expert' | 'Advanced' | 'Intermediate' | 'Basic';
-
-export interface Skill {
-  name: string;
-  level: SkillLevel;
-}
-
-export const skills: Skill[] = [
-  { name: 'Python', level: 'Expert' },
-  { name: 'C++', level: 'Advanced' },
-  { name: 'Java', level: 'Intermediate' },
-  { name: 'R', level: 'Basic' },
-  { name: 'REST', level: 'Expert' },
-  { name: 'Git', level: 'Advanced' },
-  { name: 'OpenCV', level: 'Advanced' },
-  { name: 'PyTorch', level: 'Advanced' },
-  { name: 'Tensorflow', level: 'Advanced' },
-  { name: 'MySQL', level: 'Advanced' },
-  { name: 'MongoDB', level: 'Intermediate' },
-  { name: 'AWS', level: 'Advanced' },
-  { name: 'Hugging Face', level: 'Advanced' },
-  { name: 'Langchain', level: 'Advanced' },
-  { name: 'Pandas', level: 'Advanced' },
+export const skills = [
+  {
+    category: 'GenAI and agents',
+    tools: ['RAG', 'MCP', 'LangGraph', 'LangChain', 'Tool calling', 'Structured outputs', 'Agent orchestration'],
+  },
+  {
+    category: 'Evaluation and governance',
+    tools: ['LLM-as-a-judge', 'Agent evaluation', 'Guardrails', 'Human-in-the-loop review', 'LLM observability', 'Model governance', 'MLflow', 'Arize'],
+  },
+  {
+    category: 'Cloud and data',
+    tools: ['AWS', 'Google Cloud', 'Vertex AI', 'Bedrock', 'Snowflake Intelligence', 'Airflow', 'Docker', 'PostgreSQL', 'Pinecone', 'FAISS'],
+  },
+  {
+    category: 'Machine learning and engineering',
+    tools: ['Python', 'SQL', 'C++', 'Java', 'JavaScript', 'PyTorch', 'TensorFlow', 'OpenCV', 'Hugging Face', 'XGBoost'],
+  },
 ];
-
-export const levelStyles: Record<SkillLevel, string> = {
-  Expert: 'bg-foreground text-surface',
-  Advanced: 'bg-foreground/80 text-surface',
-  Intermediate: 'bg-foreground/50 text-foreground',
-  Basic: 'bg-card text-muted border border-line',
-};

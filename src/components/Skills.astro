@@ -1,22 +1,19 @@
 ---
-import { skills, levelStyles } from '../data/skills';
+import { skills } from '../data/skills';
 ---
 
 <section id="skills" class="page-section">
-  <div class="mx-auto max-w-3xl">
-    <h2 class="section-title reveal">Skills</h2>
-    <p class="section-subtitle reveal mb-6">Tools and proficiency levels</p>
-    <div class="reveal flex flex-wrap gap-2">
-      {
-        skills.map((skill) => (
-          <div class="skill-pill flex items-center gap-2">
-            <span>{skill.name}</span>
-            <span class={`rounded px-1.5 py-0.5 text-[10px] font-medium sm:text-xs ${levelStyles[skill.level]}`}>
-              {skill.level}
-            </span>
-          </div>
-        ))
-      }
+  <div class="mx-auto max-w-5xl">
+    <h1 class="section-title">Skills</h1>
+    <div class="mt-7 border-t border-line">
+      {skills.map(({ category, tools }) => (
+        <section class="career-row">
+          <h2 class="text-lg font-semibold">{category}</h2>
+          <ul class="flex flex-wrap gap-2">
+            {tools.map((tool) => <li class="skill-pill">{tool}</li>)}
+          </ul>
+        </section>
+      ))}
     </div>
   </div>
 </section>

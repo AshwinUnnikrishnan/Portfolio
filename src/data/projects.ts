@@ -6,6 +6,12 @@ import imageSearch from '../assets/image.jpg';
 import zillow from '../assets/zil.webp';
 import stock from '../assets/stock.jpeg';
 
+export const nutritionProject = {
+  title: 'AI-Assisted Health & Nutrition Platform',
+  description: 'Built and deployed a nutrition tracker with OCR-assisted data capture, structured imports, and daily and monthly analytics. Users can process extracted data with an external LLM and import the results into the app.',
+  tools: 'Supabase · Render · OCR · Spec-driven development',
+};
+
 export interface Project {
   title: string;
   description: string;
@@ -32,18 +38,18 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: 'Connactify',
+    title: 'Connectify',
     description:
       'Built a recommender system to connect users through similar interests in activities.',
     image: social,
     link: 'https://github.com/AshwinUnnikrishnan/Connectify',
   },
   {
-    title: 'Light Weight Image Search',
+    title: 'Lightweight Image Search',
     description:
       'Built a lightweight image search in C++ using custom filters to extract features for matching.',
     image: imageSearch,
-    link: 'https://github.com/AshwinUnnikrishnan/Pattern-Recognition-and-Computer-Vision-CS533-/tree/main/Project%203%20Real-time%20Object%202-D%20Recognition',
+    link: 'https://github.com/AshwinUnnikrishnan/Pattern-Recognition-and-Computer-Vision-CS533-/tree/main/Project%202%20Content-based%20Image%20Retrieval',
   },
   {
     title: 'ETL Pipeline Zillow API',

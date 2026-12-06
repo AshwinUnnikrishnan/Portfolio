@@ -3,14 +3,14 @@ import { site } from '../data/site';
 ---
 
 <section id="contact" class="page-section">
-  <div class="reveal mx-auto max-w-3xl">
-    <h2 class="section-title">Contact</h2>
+  <div class="mx-auto max-w-5xl">
+    <h1 class="section-title">Contact</h1>
     <p class="section-subtitle mb-6">Opportunities, collaborations, or questions</p>
     <div class="pro-card grid gap-6 p-5 sm:grid-cols-2">
       <div class="space-y-3 text-sm">
         <div>
           <p class="text-xs text-muted">Email</p>
-          <a href={`mailto:${site.email}`} class="text-foreground underline-offset-2 hover:underline">{site.email}</a>
+          <a href={`mailto:${site.email}`} class="break-all text-foreground underline-offset-2 hover:underline">{site.email}</a>
         </div>
         <div>
           <p class="text-xs text-muted">GitHub</p>
@@ -31,6 +31,7 @@ import { site } from '../data/site';
         <input
           type="text"
           name="fullname"
+          aria-label="Full name"
           placeholder="Full Name"
           required
           class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
@@ -38,6 +39,7 @@ import { site } from '../data/site';
         <input
           type="email"
           name="email"
+          aria-label="Email address"
           placeholder="Email"
           required
           class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
@@ -45,11 +47,13 @@ import { site } from '../data/site';
         <input
           type="text"
           name="subject"
+          aria-label="Subject"
           placeholder="Subject"
           class="w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-foreground placeholder-muted focus:border-foreground/40 focus:outline-none focus:ring-1 focus:ring-foreground/20"
         />
         <textarea
           name="msg"
+          aria-label="Message"
           placeholder="Message"
           rows="3"
           required
